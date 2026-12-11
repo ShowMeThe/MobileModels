@@ -8221,7 +8221,10 @@ xiaomi-wear,M2234W1,cn,其他, Xiaomi Watch 2 Pro 蓝牙版
 xiaomi-wear,M2233W1,cn,其他, Xiaomi Watch 2 Pro LTE
 xiaomi-wear,M2501W1,cn,其他, Xiaomi Watch 5 蓝牙版
 xiaomi-wear,M2505W1,cn,其他, Xiaomi Watch 5 LTE
+xiaomi-wear,M2505W1,cn,其他, Xiaomi Watch 5 eSIM 版
 xiaomi-wear,M2501W1,cn,其他, Xiaomi Watch 5 国际版
+xiaomi-wear,M2609W1,cn,其他, Xiaomi Watch 6 蓝牙版
+xiaomi-wear,M2522W1,cn,其他, Xiaomi Watch 6 eSIM 版
 xiaomi-wear,REDMIWT02,cn,其他, Mi Watch Lite 国际版
 xiaomi-wear,XMWT06,cn,其他, 小米手表 Color
 xiaomi-wear,XMWTCL01,cn,其他, 小米手表 Color 运动版 国行版
@@ -8249,6 +8252,8 @@ xiaomi-wear,M2517W1,cn,其他, Xiaomi Watch S5 eSIM 版
 xiaomi-wear,M2606W1,cn,其他, Xiaomi Watch S5 41mm
 xiaomi-wear,M2607W1,cn,其他, Xiaomi Watch S5 透明版
 xiaomi-wear,M2442G1,cn,其他, Xiaomi AI Glasses
+xiaomi-wear,M2557G1,cn,其他, Xiaomi AI Glasses Pro 大框
+xiaomi-wear,M2563G1,cn,其他, Xiaomi AI Glasses Pro 小框
 xiaomi-wear,HMSH01GE,cn,其他, Redmi 手环
 xiaomi-wear,M2101B1,cn,其他, Redmi Smart Band Pro 国际版
 xiaomi-wear,M2225B1,cn,其他, Redmi 手环 2
@@ -8815,6 +8820,7 @@ huawei,DBY2-L09,en,华为, HUAWEI MatePad Air LTE
 huawei,BKY-W09,en,华为, HUAWEI MatePad 12 X Wi-Fi
 huawei,LRT-W09,en,华为, HUAWEI MatePad 12 X 2025 Wi-Fi
 huawei,WKI-W09,en,华为, HUAWEI MatePad Air 2026 Wi-Fi
+huawei,AST-W09,en,华为, HUAWEI MatePad Air Z Wi-Fi
 huawei,MRX-W09,en,华为, HUAWEI MatePad Pro 10.8 Wi-Fi
 huawei,MRX-W29,en,华为, HUAWEI MatePad Pro 10.8 Wi-Fi
 huawei,MRX-AL09,en,华为, HUAWEI MatePad Pro 10.8 LTE
