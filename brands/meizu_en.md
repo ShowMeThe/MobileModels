@@ -257,6 +257,13 @@
 
 `M582V`: MEIZU 22 (16GB+1TB)
 
+<<<<<<< HEAD
+=======
+**MEIZU AI Cube (`m2518`):**
+
+`M518Q`: MEIZU AI Cube
+
+>>>>>>> upstream/master
 **MEIZU Lucky 08 (`m2431`):**
 
 `M431Q`: MEIZU Lucky 08
@@ -515,6 +522,13 @@
 
 `M512H`: MEIZU Mblu 22 Pro Global
 
+<<<<<<< HEAD
+=======
+**mblu 30 (`m2621`):**
+
+`M2621Q`: mblu 30
+
+>>>>>>> upstream/master
 **MEIZU M3 Max (`s25`):**
 
 `S685H`: MEIZU M3 Max Global
