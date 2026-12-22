@@ -259,11 +259,17 @@
 `M582V`: 魅族 22 (16GB+1TB)
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
+=======
+>>>>>>> upstream/master
 **魅族 AI 小方块 (`m2518`):**
 
 `M518Q`: 魅族 AI 小方块
 
+<<<<<<< HEAD
+>>>>>>> upstream/master
+=======
 >>>>>>> upstream/master
 **魅族 Lucky 08 (`m2431`):**
 
@@ -530,11 +536,17 @@
 `M512H`: 魅族 Mblu 22 Pro 国际版
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
+=======
+>>>>>>> upstream/master
 **魅蓝 30 (`m2621`):**
 
 `M2621Q`: 魅蓝 30
 
+<<<<<<< HEAD
+>>>>>>> upstream/master
+=======
 >>>>>>> upstream/master
 **魅蓝 Max (`s25`):**
 
