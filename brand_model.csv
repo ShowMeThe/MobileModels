@@ -202,6 +202,7 @@ oppo,PLT140,cn,OPPO, OPPO A6x / OPPO A6m
 oppo,PYC110,cn,OPPO, OPPO A7 Pro Max
 oppo,PLT150,cn,OPPO, OPPO A7i
 oppo,PYE110,cn,OPPO, OPPO A7 Pro
+oppo,PNC110,cn,OPPO, OPPO A7 Ultra
 oppo,PBCM30,cn,OPPO, OPPO K1
 oppo,PCGM00,cn,OPPO, OPPO K3 全网通版
 oppo,PCGT00,cn,OPPO, OPPO K3 移动版
@@ -2540,6 +2541,9 @@ xiaomi,2609FRA74G,cn,小米, REDMI Note 17 Pro Max 5G 国际版
 xiaomi,2609FRA74I,cn,小米, REDMI Note 17 Pro Max 5G 印度版
 xiaomi,2609FRA74T,cn,小米, REDMI Note 17 Pro Max 5G 沙特版
 xiaomi,2609FRA56I,cn,小米, REDMI Note 17 Pro Max 5G 印度版
+xiaomi,M077CE,cn,小米, REDMI Note 18 国行版
+xiaomi,M540BF,cn,小米, REDMI Note 18 Pro 国行版
+xiaomi,M841EE,cn,小米, REDMI Note 18 Pro Max 国行版
 xiaomi,M2004J7AC,cn,小米, Redmi 10X 5G
 xiaomi,M2004J7BC,cn,小米, Redmi 10X Pro 5G
 xiaomi,M2003J15SC,cn,小米, Redmi 10X 4G
@@ -2683,6 +2687,9 @@ xiaomi,2603ARP14G,cn,小米, REDMI Pad 2 9.7 国际版
 xiaomi,2604ERP4DC,cn,小米, REDMI Pad 2 SE 4G 国行版
 xiaomi,2604ERP4DG,cn,小米, REDMI Pad 2 9.7 4G 国际版
 xiaomi,2604ERP4DI,cn,小米, REDMI Pad 2 9.7 4G 印度版
+xiaomi,M887FA,cn,小米, REDMI Pad 3 国行版
+xiaomi,2610FRP38G,cn,小米, REDMI Pad 3 国际版
+xiaomi,2610FRP38I,cn,小米, REDMI Pad 3 印度版
 xiaomi,25079RPDCC,cn,小米, REDMI K Pad
 xiaomi,26048RP6AC,cn,小米, REDMI K Pad 2
 xiaomi,M1805E10A,cn,小米, POCO F1
@@ -9665,6 +9672,9 @@ xiaomi,2510ERA8BC,cn,小米, REDMI Note 15 Pro+
 xiaomi,26021RN18C,cn,小米, REDMI Note 17
 xiaomi,2607DRA18C,cn,小米, REDMI Note 17 Pro
 xiaomi,2607DRA18C,cn,小米, REDMI Note 17 Pro / REDMI Note 17 Pro 焕新版
+xiaomi,M077CE,cn,小米, REDMI Note 18
+xiaomi,M540BF,cn,小米, REDMI Note 18 Pro
+xiaomi,M841EE,cn,小米, REDMI Note 18 Pro Max
 xiaomi,26020RN1AC,cn,小米, REDMI R70 5G / REDMI R70m 5G
 xiaomi,22081283C,cn,小米, Redmi Pad
 xiaomi,23073RPBFC,cn,小米, Redmi Pad SE
@@ -9676,6 +9686,7 @@ xiaomi,25099RP13C,cn,小米, REDMI Pad 2 Pro
 xiaomi,2509BRP2DC,cn,小米, REDMI Pad 2 Pro 5G
 xiaomi,2603ARP14C,cn,小米, REDMI Pad 2 SE
 xiaomi,2604ERP4DC,cn,小米, REDMI Pad 2 SE 4G
+xiaomi,M887FA,cn,小米, REDMI Pad 3
 xiaomi,MI-ONE,en,小米, Mi 1 Lite
 xiaomi,2012051,en,小米, Mi 1S WCDMA
 xiaomi,2012053,en,小米, Mi 1S CDMA
@@ -10341,6 +10352,9 @@ xiaomi,2609FRA74G,en,小米, REDMI Note 17 Pro Max 5G Global
 xiaomi,2609FRA74I,en,小米, REDMI Note 17 Pro Max 5G India
 xiaomi,2609FRA74T,en,小米, REDMI Note 17 Pro Max 5G Saudi Arabia
 xiaomi,2609FRA56I,en,小米, REDMI Note 17 Pro Max 5G India
+xiaomi,M077CE,en,小米, REDMI Note 18 China
+xiaomi,M540BF,en,小米, REDMI Note 18 Pro China
+xiaomi,M841EE,en,小米, REDMI Note 18 Pro Max China
 xiaomi,M2004J7AC,en,小米, Redmi 10X 5G China
 xiaomi,M2004J7BC,en,小米, Redmi 10X Pro 5G China
 xiaomi,M2003J15SC,en,小米, Redmi 10X 4G China
@@ -10642,6 +10656,9 @@ xiaomi,2603ARP14C,en,小米, REDMI Pad 2 SE China
 xiaomi,2604ERP4DG,en,小米, REDMI Pad 2 9.7 4G Global
 xiaomi,2604ERP4DI,en,小米, REDMI Pad 2 9.7 4G India
 xiaomi,2604ERP4DC,en,小米, REDMI Pad 2 SE 4G China
+xiaomi,2610FRP38G,en,小米, REDMI Pad 3 Global
+xiaomi,2610FRP38I,en,小米, REDMI Pad 3 India
+xiaomi,M887FA,en,小米, REDMI Pad 3 China
 xiaomi,26048RP6AC,en,小米, REDMI K Pad 2 China
 xiaomi,2405CPCFBG,en,小米, POCO Pad Wi-Fi Global
 xiaomi,24074PCD2I,en,小米, POCO Pad 5G India
