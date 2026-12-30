@@ -46,6 +46,7 @@
 
 `RMX2052`: 真我 X50t 5G 电信合作版
 
+<<<<<<< HEAD
 **真我 X7:**
 
 `RMX2176`: 真我 X7 5G
@@ -55,6 +56,17 @@
 `RMX2121`: 真我 X7 Pro 5G
 
 **真我 X7 Pro 至尊版:**
+=======
+**真我 X7 (`athens-b`):**
+
+`RMX2176`: 真我 X7 5G
+
+**真我 X7 Pro (`dali`):**
+
+`RMX2121`: 真我 X7 Pro 5G
+
+**真我 X7 Pro 至尊版 (`diana-b`):**
+>>>>>>> upstream/master
 
 `RMX3115`: 真我 X7 Pro 至尊版 5G 全网通版
 
@@ -62,6 +74,7 @@
 
 ## GT 系列
 
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
@@ -851,6 +864,9 @@
 =======
 **真我 GT (`cupid`):**
 >>>>>>> upstream/master
+=======
+**真我 GT (`cupid-b`):**
+>>>>>>> upstream/master
 
 `RMX2202`: 真我 GT 5G
 
@@ -862,6 +878,7 @@
 
 `RMX3366`: 真我 GT 大师探索版
 
+<<<<<<< HEAD
 **真我 GT2 (`porsche`):**
 
 `RMX3310`: 真我 GT2
@@ -4674,6 +4691,23 @@
 
 `RMX3820`: 真我 GT5
 >>>>>>> upstream/master
+=======
+**真我 GT2 (`porsche`) (`porsche-b`):**
+
+`RMX3310`: 真我 GT2
+
+**真我 GT2 Pro (`ferrari`):**
+
+`RMX3300`: 真我 GT2 Pro
+
+**真我 GT2 大师探索版 (`jennie`) (`jennie-a`):**
+
+`RMX3551`: 真我 GT2 大师探索版
+
+**真我 GT5 (`zonda-a`)**
+
+`RMX3820`: 真我 GT5
+>>>>>>> upstream/master
 
 **真我 GT5 240W (`zonda-b`):**
 
@@ -4687,6 +4721,7 @@
 
 `RMX3800`: 真我 GT6
 
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
@@ -6780,6 +6815,11 @@
 
 `RMX6688`: 真我 GT7 / 真我 GT7 阿斯顿马丁 F1 限量版
 >>>>>>> upstream/master
+=======
+**真我 GT7 (`targa`):**
+
+`RMX6688`: 真我 GT7 / 真我 GT7 阿斯顿马丁 F1 限量版
+>>>>>>> upstream/master
 
 **真我 GT7 Pro (`pista`):**
 
@@ -7178,6 +7218,9 @@
 <<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
+>>>>>>> upstream/master
+=======
 >>>>>>> upstream/master
 =======
 >>>>>>> upstream/master
@@ -7961,6 +8004,7 @@
 
 `RMX6699`: 真我 GT8
 
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
@@ -9235,10 +9279,13 @@
 >>>>>>> upstream/master
 =======
 >>>>>>> upstream/master
+=======
+>>>>>>> upstream/master
 **真我 GT8 Pro (`lafa`):**
 
 `RMX5200`: 真我 GT8 Pro / 真我 GT8 Pro 阿斯顿马丁 F1 限量版
 
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
@@ -13103,6 +13150,26 @@
 >>>>>>> upstream/master
 =======
 >>>>>>> upstream/master
+=======
+## Neo 系列
+
+**真我 GT Neo (`cupid-a`):**
+
+`RMX3031`: 真我 GT Neo 5G
+
+**真我 GT Neo 闪速版 (`cupid-d`):**
+
+`RMX3350`: 真我 GT Neo 闪速版
+
+**真我 GT Neo2 (`bitra`) (`porsche-a`):**
+
+`RMX3370`: 真我 GT Neo2 / 真我 GT Neo2 龙珠定制版
+
+**真我 GT Neo2T (`cupid-e`):**
+
+`RMX3357`: 真我 GT Neo2T
+
+>>>>>>> upstream/master
 **真我 GT Neo3 (`lisa-a`):**
 
 `RMX3560`: 真我 GT Neo3
@@ -13380,6 +13447,9 @@
 <<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
+>>>>>>> upstream/master
+=======
 >>>>>>> upstream/master
 =======
 >>>>>>> upstream/master
@@ -13922,6 +13992,7 @@
 
 `RMX3700`: 真我 GT Neo5 SE
 
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
@@ -16015,11 +16086,17 @@
 
 `RMX3852`: 真我 GT Neo6 / 真我 GT Neo6 《完美世界》动画云曦限定礼盒
 >>>>>>> upstream/master
+=======
+**真我 GT Neo6 (`bale-b`):**
+
+`RMX3852`: 真我 GT Neo6 / 真我 GT Neo6 《完美世界》动画云曦限定礼盒
+>>>>>>> upstream/master
 
 **真我 GT Neo6 SE (`bale-a`):**
 
 `RMX3850`: 真我 GT Neo6 SE
 
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
@@ -17691,6 +17768,8 @@
 >>>>>>> upstream/master
 =======
 >>>>>>> upstream/master
+=======
+>>>>>>> upstream/master
 **真我 Neo7 (`cayman-a`):**
 
 `RMX5060`: 真我 Neo7 / 真我 Neo7 《画江湖之不良人》限定礼盒
@@ -17966,6 +18045,9 @@
 <<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
+>>>>>>> upstream/master
+=======
 >>>>>>> upstream/master
 =======
 >>>>>>> upstream/master
@@ -18503,6 +18585,7 @@
 `RMX5080`: 真我 Neo7 SE
 
 **真我 Neo7x (`dongfeng`):**
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
@@ -19917,6 +20000,8 @@
 >>>>>>> upstream/master
 =======
 >>>>>>> upstream/master
+=======
+>>>>>>> upstream/master
 
 `RMX5071`: 真我 Neo7x
 
@@ -20215,6 +20300,9 @@
 <<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
+>>>>>>> upstream/master
+=======
 >>>>>>> upstream/master
 =======
 >>>>>>> upstream/master
@@ -20808,7 +20896,11 @@
 
 `RMX2117`: 真我 Q2 5G
 
+<<<<<<< HEAD
 **真我 Q2 Pro:**
+=======
+**真我 Q2 Pro (`athens-c`):**
+>>>>>>> upstream/master
 
 `RMX2173`: 真我 Q2 Pro 5G
 
@@ -20816,6 +20908,7 @@
 
 `RMX2200`: 真我 Q2i 5G
 
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
@@ -24008,6 +24101,24 @@
 >>>>>>> upstream/master
 =======
 >>>>>>> upstream/master
+=======
+**真我 Q3 (`zeus`):**
+
+`RMX3161`: 真我 Q3 5G
+
+**真我 Q3 Pro (`cupid-c`):**
+
+`RMX2205`: 真我 Q3 Pro 5G
+
+**真我 Q3 Pro 狂欢版 (`luna`):**
+
+`RMX3142`: 真我 Q3 Pro 狂欢版
+
+**真我 Q3i (`apollo-b`):**
+
+`RMX3042`: 真我 Q3i 5G
+
+>>>>>>> upstream/master
 **真我 Q3s (`ice`):**
 
 `RMX3461`: 真我 Q3s
@@ -24304,6 +24415,9 @@
 <<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
+>>>>>>> upstream/master
+=======
 >>>>>>> upstream/master
 =======
 >>>>>>> upstream/master
@@ -24886,6 +25000,7 @@
 
 `RMX3372`: 真我 Q5 Pro
 
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
@@ -25775,6 +25890,8 @@
 >>>>>>> upstream/master
 =======
 >>>>>>> upstream/master
+=======
+>>>>>>> upstream/master
 **真我 Q5i (`alice`):**
 
 `RMX3574`: 真我 Q5i
@@ -26046,6 +26163,9 @@
 <<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
+>>>>>>> upstream/master
+=======
 >>>>>>> upstream/master
 =======
 >>>>>>> upstream/master
@@ -26584,6 +26704,7 @@
 
 ## 数字系列
 
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
@@ -27459,6 +27580,8 @@
 >>>>>>> upstream/master
 =======
 >>>>>>> upstream/master
+=======
+>>>>>>> upstream/master
 **真我 10 (`blade`):**
 
 `RMX3615`: 真我 10
@@ -27733,6 +27856,9 @@
 <<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
+>>>>>>> upstream/master
+=======
 >>>>>>> upstream/master
 =======
 >>>>>>> upstream/master
@@ -28270,6 +28396,7 @@
 
 `RMX3663`: 真我 10 Pro
 
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
@@ -29426,6 +29553,9 @@
 =======
 **真我 10 Pro+ (`roma`):**
 >>>>>>> upstream/master
+=======
+**真我 10 Pro+ (`roma`):**
+>>>>>>> upstream/master
 
 `RMX3687`: 真我 10 Pro+
 
@@ -29438,6 +29568,7 @@
 `RMX3770`: 真我 11 Pro
 
 **真我 11 Pro+ (`chengdu`):**
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
@@ -30296,6 +30427,16 @@
 `RMX3992`: 真我 12
 
 **真我 12x:**
+=======
+
+`RMX3740`: 真我 11 Pro+
+
+**真我 12 (`barley`):**
+
+`RMX3992`: 真我 12
+
+**真我 12x (`barley-c`):**
+>>>>>>> upstream/master
 
 `RMX3993`: 真我 12x
 
@@ -30307,6 +30448,7 @@
 
 `RMX3841`: 真我 12 Pro+
 
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
@@ -32664,6 +32806,8 @@
 >>>>>>> upstream/master
 =======
 >>>>>>> upstream/master
+=======
+>>>>>>> upstream/master
 **真我 13 (`barley-x`):**
 
 `RMX3952`: 真我 13
@@ -32696,6 +32840,7 @@
 
 `RMX5105`: 真我 15
 
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
@@ -34314,6 +34459,8 @@
 >>>>>>> upstream/master
 =======
 >>>>>>> upstream/master
+=======
+>>>>>>> upstream/master
 **真我 15 Pro (`neutron`):**
 
 `RMX5100`: 真我 15 Pro / 真我 15 Pro 《权力的游戏》限定版
@@ -34322,6 +34469,7 @@
 
 `RMX5112`: 真我 15T
 
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
@@ -35281,6 +35429,8 @@
 >>>>>>> upstream/master
 =======
 >>>>>>> upstream/master
+=======
+>>>>>>> upstream/master
 ## V 系列
 
 **真我 V3:**
@@ -35295,28 +35445,45 @@
 
 `RMX2112`: 真我 V5 5G 运营商定制版
 
+<<<<<<< HEAD
 **真我 V11:**
+=======
+**真我 V11 (`carr`):**
+>>>>>>> upstream/master
 
 `RMX3121`: 真我 V11 5G 全网通版
 
 `RMX3122`: 真我 V11 5G 运营商定制版
 
+<<<<<<< HEAD
 **真我 V11s:**
 
 `RMX3125`: 真我 V11s 5G
 
 **真我 V13:**
+=======
+**真我 V11s (`carr-b`):**
+
+`RMX3125`: 真我 V11s 5G
+
+**真我 V13 (`apollo-b`):**
+>>>>>>> upstream/master
 
 `RMX3041`: 真我 V13 5G 全网通版
 
 `RMX3043`: 真我 V13 5G 运营商定制版
 
+<<<<<<< HEAD
 **真我 V15:**
+=======
+**真我 V15 (`athens-d`):**
+>>>>>>> upstream/master
 
 `RMX3092`: 真我 V15 5G 全网通版
 
 `RMX3093`: 真我 V15 5G 运营商定制版
 
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
@@ -36216,6 +36383,8 @@
 >>>>>>> upstream/master
 =======
 >>>>>>> upstream/master
+=======
+>>>>>>> upstream/master
 **真我 V20 (`blade`):**
 
 `RMX3610` `RMX3611`: 真我 V20
@@ -36506,6 +36675,9 @@
 <<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
+>>>>>>> upstream/master
+=======
 >>>>>>> upstream/master
 =======
 >>>>>>> upstream/master
@@ -37055,6 +37227,7 @@
 
 `RMX3996`: 真我 V60s
 
+<<<<<<< HEAD
 **真我 V60 Pro (`rado`):**
 
 `RMX3953`: 真我 V60 Pro
@@ -37914,6 +38087,17 @@
 >>>>>>> upstream/master
 =======
 >>>>>>> upstream/master
+=======
+**真我 V60 Pro (`rado-a`):**
+
+`RMX3953`: 真我 V60 Pro
+
+**真我 V70 (`rado-c`):**
+
+`RMX3946`: 真我 V70 / 真我 V70 AI版
+
+**真我 V70s (`rado-c`):**
+>>>>>>> upstream/master
 
 `RMX3948`: 真我 V70s
 
@@ -38207,7 +38391,11 @@
 <<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 **真我平板 X:**
+=======
+**真我平板 X (`tyr`):**
+>>>>>>> upstream/master
 =======
 **真我平板 X (`tyr`):**
 >>>>>>> upstream/master
